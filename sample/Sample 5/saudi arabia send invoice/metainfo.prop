@@ -1,0 +1,5 @@
+#Store metainfo properties
+#Thu May 14 13:51:23 UTC 2026
+description=This will call "Saudi Arabia Invoice Reporting" or "Saudi Arabia Invoice Clearance" according to the Invoice Type.
+source=SAPCloudPlatform
+target=GovernmentSaudiArabia

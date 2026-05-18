@@ -1,0 +1,6 @@
+#Mon Jan 16 07:25:27 UTC 2023
+Sender_URL=/SaudiArabiaSendInvoice
+Issuer_DN=&lt;ISSUER_DN&gt;
+Sender_User_Role=ESBMessaging.send
+Subject_DN=&lt;SUBJECT_DN&gt;
+Sender_Authorization=RoleBased
