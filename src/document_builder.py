@@ -1522,6 +1522,8 @@ def build_specification_document(
             "7.8 File Inventory",
             "7.9 Artifact Evidence",
         ])
+    # Keep the index limited to main section titles.
+    toc_entries = [entry for entry in toc_entries if entry.split(" ", 1)[0].endswith(".")]
     builder.add_toc_placeholder(toc_entries)
 
     # -------------------------------------------------------------------------
